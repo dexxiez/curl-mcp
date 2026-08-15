@@ -1,0 +1,24 @@
+{
+  "name": "curl-mcp",
+  "version": "3.0.0",
+  "description": "Local stdio MCP server that curls anything this machine can reach",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "curl-mcp": "src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "compile": "bun build --compile --minify --outfile=dist/curl-mcp --bytecode --format=esm ./src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "fmt": "prettier src --write"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "devDependencies": {
+    "@types/bun": "1.3.14",
+    "prettier": "3.9.6",
+    "typescript": "7.0.2"
+  }
+}
